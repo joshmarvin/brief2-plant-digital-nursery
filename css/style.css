@@ -1,7 +1,5 @@
 
-/* =====================================
-   1. RÉINITIALISATION GÉNÉRALE
-===================================== */
+/* 1. RÉINITIALISATION GÉNÉRALE  */
 
 * {
     margin: 0;
@@ -21,9 +19,8 @@ body {
     margin: 10px;
 }
 
-/* =====================================
-   2. EN-TÊTE ET NAVIGATION
-===================================== */
+/* 2. EN-TÊTE ET NAVIGATION */
+
 
 header {
     background-color: #123c2a;
@@ -72,9 +69,7 @@ nav a:last-child:hover {
     background-color: #df8c0b;
 }
 
-/* =====================================
-   3. BANNIÈRE D'ACCUEIL
-===================================== */
+/* 3. BANNIÈRE D'ACCUEIL */
 
 .hero {
     position: relative;
@@ -174,9 +169,7 @@ nav a:last-child:hover {
     background-color: #df8c0b;
 }
 
-/* =====================================
-   4. SECTION NOTRE PARCOURS
-===================================== */
+/* 4. SECTION NOTRE PARCOURS */
 
 #parcours {
     background-color: #b7cdb1;
@@ -211,9 +204,7 @@ nav a:last-child:hover {
     font-weight: bold;
 }
 
-/* =====================================
-   5. PIED DE PAGE
-===================================== */
+/* 5. PIED DE PAGE */
 
 footer {
     background-color: #123c2a;
@@ -232,9 +223,7 @@ footer p {
     margin-bottom: 8px;
 }
 
-/* =====================================
-   6. ANIMATION
-===================================== */
+/* 6. ANIMATION */
 
 @keyframes apparition {
 
@@ -250,9 +239,7 @@ footer p {
 
 }
 
-/* =====================================
-   7. ADAPTATION AUX PETITS ÉCRANS
-===================================== */
+/* 7. ADAPTATION AUX PETITS ÉCRANS */
 
 @media screen and (max-width: 768px) {
 
