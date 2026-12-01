@@ -15,3 +15,65 @@ body {
     line-height: 1.6;
 
 }
+header {
+    background-color: #123c2a;
+    color: #ffffff;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px  7%;
+
+}
+
+header h1 {
+    color:  #f5a623;
+
+}
+
+/*boutons nous contacter*/
+
+nav a:last-child {
+    background-color: #f5a623;
+    color:  #ffffff;
+
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+
+nav a:last-child:hover {
+    background-color: #df8c0b;
+}
+/* ici la banniere d'acceuil */
+
+.hero {
+    position: relative;
+    min-height: 550px;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 7%;
+    overflow: hidden;
+}
+/*image de la banniere */
+
+.hero img {
+    position:absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit:  cover;
+    z-index: 0;
+}
+
+/* voilesombre sur l'image */
+
+.hero::before{
+    content: "";
+    position:absolute
+    inset:0;
+}
