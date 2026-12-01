@@ -267,3 +267,106 @@ footer p {
     }
 
 }
+
+/* la page pepiniere*/
+
+/*lien dans le menu */
+nav a.active{
+    background-color:#a8df78 ;
+    color: #16452e;
+    padding: 7px 12px;
+    boder border-radius: 20px;
+}
+
+/* la grande image */
+
+.banniere-pepiniere{
+    width: 100%;
+    height: 195px;
+    overflow: hidden;
+}
+
+.banniere-pepiniere img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Section de préparation */
+.preparation {
+    padding: 5px 5% 40px;
+}
+.preparation h2 {
+    color: #18583a;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+/* Les trois blocs */
+.cartes-preparation{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+.carte {
+    flex: 1;
+    background-color: #edf5e8;
+    border: 1px solid #d6e5cf ;
+    border-top: 8px solide #247c48;
+    border-radius: 10px 10px 15px 15px;
+    padding:  12px 14px ;
+    min-height: 105px;
+}
+.carte h3 {
+    color: #20583b;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.carte p {
+    color:#20583b ;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+/* Encadre A retenir */
+.a-retenir {
+    background-color: #155432;
+    color: white;
+    margin-top: 28px;
+    padding: 18px 22px;
+    border-radius: 15px;
+}
+
+.a-retenir h3 {
+    color: #b7e58a;
+    margin-bottom: 8px;
+}
+
+.a-retenir p {
+    font-size: 15px;
+}
+
+/* Pied de page */
+footer {
+    background-color: #155432;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+}
+
+/* Adaptation aux petits écrans */
+@media screen and (max-width: 768px) {
+    .cartes-preparation {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .preparation h2 {
+        font-size: 19px;
+    }
+
+    .banniere-pepiniere {
+        height: 160px;
+    }
+}
