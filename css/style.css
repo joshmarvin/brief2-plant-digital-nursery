@@ -74,6 +74,9 @@ nav a:last-child:hover {
 
 .hero::before{
     content: "";
-    position:absolute
-    inset:0;
+
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.48);
+    z-index: 1;
 }
