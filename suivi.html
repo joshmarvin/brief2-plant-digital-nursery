@@ -50,49 +50,80 @@
 
                 <h3>Fiche d’observation</h3>
 
-                <form>
+                <form id="formulaire-suivi">
 
+                    <!-- DATE -->
                     <div class="champ">
                         <label for="date">Date d’observation</label>
+
                         <input
-                            type="text"
+                            type="date"
                             id="date"
-                            placeholder="JJ/MM/AAAA">
+                            required>
                     </div>
 
+                    <!-- HAUTEUR -->
                     <div class="champ">
                         <label for="hauteur">
                             Hauteur moyenne des plants (cm)
                         </label>
+
                         <input
                             type="number"
                             id="hauteur"
-                            placeholder="Ex. : 8">
+                            placeholder="Ex. : 8"
+                            min="0.1"
+                            step="0.1"
+                            required>
                     </div>
 
+                    <!-- NOMBRE DE FEUILLES -->
                     <div class="champ">
                         <label for="feuilles">
                             Nombre moyen de feuilles
                         </label>
+
                         <input
                             type="number"
                             id="feuilles"
-                            placeholder="Ex. : 4">
+                            placeholder="Ex. : 4"
+                            min="0"
+                            step="1"
+                            required>
                     </div>
 
+                    <!-- ETAT GENERAL -->
                     <div class="champ">
-                        <label for="etat">État général des plants</label>
-                        <input
-                            type="text"
-                            id="etat"
-                            placeholder="Bon / Moyen / À surveiller">
+                        <label for="etat">
+                            État général des plants
+                        </label>
+
+                        <select id="etat" required>
+
+                            <option value="">Choisir un état</option>
+                            <option value="Bon">Bon</option>
+                            <option value="Moyen">Moyen</option>
+                            <option value="À surveiller">À surveiller</option>
+
+                        </select>
                     </div>
 
+                    <!-- OBSERVATIONS COMPLEMENTAIRES -->
                     <div class="champ">
                         <label for="observations">
                             Observations complémentaires
                         </label>
+
+                        <textarea
+                            id="observations"
+                            placeholder="Décris l'état des plants..."
+                            rows="3"></textarea>
                     </div>
+
+                    <!-- BOUTON ENREGISTRER -->
+                    <button type="submit">
+                        Enregistrer l'observation
+                    </button>
 
                 </form>
 
@@ -105,19 +136,21 @@
 
                 <p>Les observations enregistrées</p>
 
-                <div class="bloc-historique">
+                <!-- LES OBSERVATIONS SERONT AFFICHÉES ICI -->
+                <div id="liste-observations">
 
-                    <h4>Dernier relevé</h4>
-
-                    <p>Date • hauteur • état des plants</p>
+                    <!-- JavaScript ajoutera les relevés ici -->
 
                 </div>
 
+                <!-- CONSEIL -->
                 <div class="bloc-historique">
 
                     <h4>Conseil</h4>
 
-                    <p>Comparer les relevés au fil du temps.</p>
+                    <p>
+                        Comparer les relevés au fil du temps.
+                    </p>
 
                 </div>
 
@@ -135,6 +168,9 @@
         </p>
 
     </footer>
+
+    <!-- CONNEXION AVEC JAVASCRIPT -->
+    <script src="js/script.js"></script>
 
 </body>
 </html>

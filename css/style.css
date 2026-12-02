@@ -473,19 +473,20 @@ footer p {
 
 
 
+
 /* =========================================================
-   11. PAGE ÉTAPES : BANDEAU DE PRÉSENTATION
+   PAGE ETAPES : BANDEAU DE PRESENTATION
    ========================================================= */
 
 .intro-etapes {
-    padding: 10px 5% 32px;
+    padding: 10px 5% 25px;
     background-color: #edf7e9;
 }
 
 .intro-etapes h2 {
+    margin-bottom: 3px;
     color: #18583a;
     font-size: 30px;
-    margin-bottom: 8px;
 }
 
 .intro-etapes p {
@@ -495,36 +496,47 @@ footer p {
 
 
 /* =========================================================
-   12. PAGE ÉTAPES : LES SIX CARTES
+   PAGE ETAPES : ORGANISATION DES SIX CARTES
    ========================================================= */
 
 .liste-etapes {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 26px 35px;
-    padding: 35px 5%;
+    gap: 35px 20px;
+    padding: 30px 5% 30px;
 }
+
+
+/* =========================================================
+   APPARENCE GENERALE DES CARTES
+   ========================================================= */
 
 .etape {
     overflow: hidden;
     border: 1px solid #d6e5cf;
-    border-radius: 16px;
+    border-radius: 18px;
     background-color: #edf5e8;
 }
+
+
+/* =========================================================
+   EN-TETE DES CARTES : NUMERO ET TITRE
+   ========================================================= */
 
 .entete-etape {
     display: flex;
     align-items: center;
-    gap: 8px;
-    min-height: 78px;
-    padding: 12px;
+    justify-content: center;
+    gap: 12px;
+    min-height: 43px;
+    padding: 5px 8px;
     background-color: #cfe5c3;
-    border-radius: 15px;
+    border-radius: 15px 15px 0 0;
 }
 
 .entete-etape span {
     color: #247c48;
-    font-size: 28px;
+    font-size: 25px;
     font-weight: bold;
 }
 
@@ -533,39 +545,69 @@ footer p {
     font-size: 15px;
 }
 
+
+/* =========================================================
+   CONTENU DES CARTES
+   ========================================================= */
+
 .contenu-etape {
-    min-height: 68px;
-    padding: 8px;
+    padding: 0 9px 8px;
 }
 
+
+/* IMAGES DES SIX ETAPES */
+
+.contenu-etape img {
+    display: block;
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+
+/* DESCRIPTION DES ETAPES */
+
 .contenu-etape p {
+    margin-bottom: 3px;
     color: #657064;
     font-size: 12px;
     line-height: 1.3;
 }
 
+
+/* LIENS VOIR LES DETAILS */
+
 .contenu-etape a {
+    display: inline-block;
     color: #247c48;
     font-size: 12px;
     font-weight: bold;
     text-decoration: none;
 }
 
+.contenu-etape a:hover {
+    color: #f5a623;
+}
+
 
 /* =========================================================
-   13. RESPONSIVE : ADAPTATION AUX PETITS ÉCRANS
+   ADAPTATION AUX TABLETTES ET TELEPHONES
    ========================================================= */
 
 @media screen and (max-width: 768px) {
 
     .liste-etapes {
         grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
+        gap: 20px;
     }
 
     .intro-etapes h2 {
         font-size: 24px;
     }
+
 }
 
 @media screen and (max-width: 500px) {
@@ -573,6 +615,15 @@ footer p {
     .liste-etapes {
         grid-template-columns: 1fr;
     }
+
+    .entete-etape {
+        justify-content: flex-start;
+    }
+
+    .contenu-etape img {
+        height: 160px;
+    }
+
 }
 
 
@@ -599,132 +650,89 @@ footer p {
 
 
 /* =========================================================
-   15. PAGE AGRITECH : ORGANISATION DES QUATRE CARTES
+   15. PAGE AGRITECH : GRILLE DES QUATRE BLOCS
    ========================================================= */
 
 .liste-agritech {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 28px 60px;
-    padding: 15px 5% 60px;
+    column-gap: 45px;
+    row-gap: 12px;
+    padding: 15px 5% 35px;
 }
 
 
-/* APPARENCE GENERALE DES CARTES */
-
-.carte-agritech {
-    min-height: 125px;
-    padding: 18px 15px;
-    border: 1px solid #d6e5cf;
-    border-top: 8px solid #247c48;
-    border-radius: 8px 8px 15px 15px;
-    background-color: #edf5e8;
-}
+/* =========================================================
+   16. TITRES DES BLOCS
+   ========================================================= */
 
 .carte-agritech h3 {
-    margin-bottom: 12px;
+    margin: 0 0 4px 30px;
     color: #20583b;
     font-size: 16px;
 }
 
-.carte-agritech p {
+
+/* =========================================================
+   17. CONTENU DES BLOCS
+   ========================================================= */
+
+/* AFFICHAGE DES IMAGES AGRITECH */
+
+.contenu-agritech img {
+    display: block;
+    width: 100%;
+    height: 115px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+
+
+/* IMAGES AGRITECH */
+
+
+
+
+/* DESCRIPTIONS */
+
+.contenu-agritech p {
+    margin-top: 3px;
     color: #657064;
     font-size: 12px;
-    line-height: 1.5;
+    line-height: 1.4;
 }
 
 
-/* CARTE DES CAPTEURS ENVIRONNEMENTAUX */
+/* BORDURE ORANGE DES DEUX BLOCS DU BAS */
 
-.capteurs {
-    padding: 0;
-    border: none;
-    background-color: transparent;
-}
-
-.capteurs h3 {
-    margin: -24px 0 0;
-    padding-bottom: 2px;
-    color: #20583b;
-    font-size: 16px;
-}
-
-.description-agritech {
-    min-height: 125px;
-    padding: 40px 15px 15px;
-    border: 1px solid #d6e5cf;
-    border-top: 8px solid #247c48;
-    border-radius: 8px 8px 15px 15px;
-    background-color: #edf5e8;
-}
-
-.description-agritech p {
-    color: #657064;
-    font-size: 12px;
-}
-
-
-/* COULEUR ORANGE DES CARTES DU BAS */
-
-.panneau,
-.suivi {
+.carte-agritech:nth-child(3) .contenu-agritech,
+.carte-agritech:nth-child(4) .contenu-agritech {
     border-top-color: #f5a623;
 }
 
 
 /* =========================================================
-   16. RESPONSIVE : TABLETTES ET TELEPHONES
+   18. RESPONSIVE : TABLETTES ET TELEPHONES
    ========================================================= */
 
 @media screen and (max-width: 768px) {
 
     .liste-agritech {
         grid-template-columns: 1fr;
-        gap: 25px;
+        row-gap: 20px;
     }
 
     .intro-agritech h2 {
         font-size: 24px;
     }
 
-    .capteurs h3 {
-        margin-top: 0;
-        margin-bottom: 8px;
+    .contenu-agritech img {
+        height: 160px;
     }
+
 }
-
-/* =========================================================
-   17. PAGE SUIVI : BANDEAU DE PRESENTATION
-   ========================================================= */
-
-.intro-suivi {
-    padding: 12px 2.5% 22px;
-    background-color: #edf7e9;
-}
-
-.intro-suivi h2 {
-    margin-bottom: 8px;
-    color: #18583a;
-    font-size: 30px;
-}
-
-.intro-suivi p {
-    color: #657064;
-    font-size: 15px;
-}
-
-
-/* =========================================================
-   18. PAGE SUIVI : ORGANISATION PRINCIPALE
-   ========================================================= */
-
-.zone-suivi {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 18px;
-    padding: 25px 2.5% 48px;
-}
-
 
 /* =========================================================
    19. FICHE D'OBSERVATION
