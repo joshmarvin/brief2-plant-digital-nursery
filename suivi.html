@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Suivi des plants - Plant Digital Nursery</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- EN-TÊTE ET MENU -->
+    <header>
+
+        <h1>Plant Digital Nursery</h1>
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="pepiniere.html">La pépinière</a>
+            <a href="etapes.html">Étapes</a>
+            <a href="agritech.html">Agritech</a>
+            <a href="suivi.html" class="active">Suivi des plants</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- BANDEAU DE PRESENTATION -->
+        <section class="intro-suivi">
+
+            <h2>Suivi de la pépinière</h2>
+
+            <p>
+                Enregistrer les observations réalisées sur les plants de tomate.
+            </p>
+
+        </section>
+
+        <!-- ZONE PRINCIPALE -->
+        <section class="zone-suivi">
+
+            <!-- FICHE D'OBSERVATION -->
+            <div class="fiche-observation">
+
+                <h3>Fiche d’observation</h3>
+
+                <form>
+
+                    <div class="champ">
+                        <label for="date">Date d’observation</label>
+                        <input
+                            type="text"
+                            id="date"
+                            placeholder="JJ/MM/AAAA">
+                    </div>
+
+                    <div class="champ">
+                        <label for="hauteur">
+                            Hauteur moyenne des plants (cm)
+                        </label>
+                        <input
+                            type="number"
+                            id="hauteur"
+                            placeholder="Ex. : 8">
+                    </div>
+
+                    <div class="champ">
+                        <label for="feuilles">
+                            Nombre moyen de feuilles
+                        </label>
+                        <input
+                            type="number"
+                            id="feuilles"
+                            placeholder="Ex. : 4">
+                    </div>
+
+                    <div class="champ">
+                        <label for="etat">État général des plants</label>
+                        <input
+                            type="text"
+                            id="etat"
+                            placeholder="Bon / Moyen / À surveiller">
+                    </div>
+
+                    <div class="champ">
+                        <label for="observations">
+                            Observations complémentaires
+                        </label>
+                    </div>
+
+                </form>
+
+            </div>
+
+            <!-- HISTORIQUE -->
+            <aside class="historique">
+
+                <h3>Historique</h3>
+
+                <p>Les observations enregistrées</p>
+
+                <div class="bloc-historique">
+
+                    <h4>Dernier relevé</h4>
+
+                    <p>Date • hauteur • état des plants</p>
+
+                </div>
+
+                <div class="bloc-historique">
+
+                    <h4>Conseil</h4>
+
+                    <p>Comparer les relevés au fil du temps.</p>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer id="contact">
+
+        <p>
+            🌱 Plant Digital Nursery • Projet DFS 2026 by Abo k josué
+        </p>
+
+    </footer>
+
+</body>
+</html>
