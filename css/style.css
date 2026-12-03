@@ -838,3 +838,41 @@ footer p {
         padding: 20px;
     }
 }
+/* PAGE DE PRESENTATION VIDEO */
+
+.presentation-video {
+    text-align: center;
+    padding: 40px 5%;
+    background-color: #f4f8f1;
+}
+
+.presentation-video h2 {
+    color: #18583a;
+    margin-bottom: 15px;
+}
+
+.presentation-video p {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.presentation-video video {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 25px;
+    border-radius: 12px;
+}
+
+.presentation-video .bouton {
+    display: inline-block;
+    margin-top: 15px;
+}
+.conteneur-video img{
+    width: 80%;
+    height: auto;
+    background-attachment:cover;
+    border-radius: 30px;
+  
+   
+}

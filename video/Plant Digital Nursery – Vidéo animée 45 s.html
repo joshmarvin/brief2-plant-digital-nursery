@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plant Digital Nursery – Vidéo 45 s</title>
+<style>
+:root{--bg:#eef5e8;--ink:#1d3b22;--green:#2e7d32;--red:#d84315;--card:#fff;--soft:#dcebd2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a11;--ink:#e6f2df;--card:#1a2a1d;--soft:#243a28}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;align-items:center;gap:12px;padding:12px}
+#stage{position:relative;width:100%;max-width:960px;aspect-ratio:16/9;background:linear-gradient(135deg,#e9f6df,#cfe8c0);border-radius:14px;overflow:hidden;color:#1d3b22;container-type:inline-size}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.2cqw;padding:4cqw 4cqw 12cqw;text-align:center;opacity:0;pointer-events:none;transition:opacity .5s}
+.scene.on{opacity:1}
+.scene.on>*{animation:up .7s both}
+.scene.on>*:nth-child(2){animation-delay:.15s}.scene.on>*:nth-child(3){animation-delay:.3s}
+@keyframes up{from{opacity:0;transform:translateY(3cqw)}to{opacity:1;transform:none}}
+h1{font-size:6cqw;margin:0;letter-spacing:.05em;color:#1b5e20}
+h2{font-size:3.6cqw;margin:0;color:#1b5e20}
+p{font-size:2.3cqw;margin:0}
+.big{font-size:12cqw;line-height:1}
+.row{display:flex;gap:2cqw;justify-content:center;flex-wrap:wrap}
+.chip{background:#fff;border-radius:2cqw;padding:1.6cqw 2.2cqw;font-size:2.2cqw;box-shadow:0 .4cqw 1.2cqw #0002;transition:all .4s;opacity:.45;transform:scale(.92)}
+.chip.on{opacity:1;transform:scale(1.06);background:var(--red);color:#fff}
+.chip i{display:block;font-style:normal;font-size:4cqw}
+.phone{background:#fff;border-radius:2cqw;padding:2cqw 3cqw;width:46cqw;text-align:left;box-shadow:0 .6cqw 2cqw #0003;font-size:2cqw}
+.bar{height:1.4cqw;background:#cfe8c0;border-radius:1cqw;margin:1cqw 0;overflow:hidden}
+.bar b{display:block;height:100%;width:0;background:var(--green);transition:width 2.5s}
+.go .bar b{width:100%}
+.ok{color:var(--green);font-weight:700;opacity:0;transition:opacity .4s}
+.ok.on{opacity:1}
+.hist{display:flex;gap:1cqw;align-items:flex-end;height:9cqw;margin-top:1cqw}
+.hist b{flex:1;background:var(--green);border-radius:.6cqw .6cqw 0 0;height:0;transition:height 1s}
+.end{background:#1b5e20;color:#fff}
+.end h1,.end h2{color:#fff}
+#sig{position:absolute;left:0;right:0;bottom:7.5cqw;text-align:center;font-size:1.6cqw;opacity:.7;transition:opacity .5s}
+#sub{position:absolute;left:4cqw;right:4cqw;bottom:2cqw;background:#000a;color:#fff;border-radius:1cqw;padding:1cqw 2cqw;font-size:2cqw;text-align:center;min-height:4.4cqw}
+#prog{position:absolute;left:0;bottom:0;height:.8cqw;width:0;background:var(--red)}
+#ctl{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center}
+button{font:inherit;padding:10px 20px;border:0;border-radius:999px;background:var(--green);color:#fff;cursor:pointer}
+#time{font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<div id="stage">
+ <div class="scene" id="s0"><div class="big">🍅</div><h1>PLANT DIGITAL NURSERY</h1><p>Pépinière numérique de tomate</p></div>
+ <div class="scene" id="s1"><h2>La pépinière</h2><div class="row"><div class="chip"><i>🏡</i>Espace</div><div class="chip"><i>🧰</i>Matériel</div><div class="chip"><i>🪴</i>Substrat</div></div><p>Préparer son espace de production</p></div>
+ <div class="scene" id="s2"><h2>Les six étapes</h2><div class="row" id="steps"></div></div>
+ <div class="scene" id="s3"><h2>L’Agritech au service de la culture</h2><div class="row" id="agri"></div></div>
+ <div class="scene" id="s4"><h2>Suivi de la pépinière</h2><div class="phone" id="ph"><b>Fiche d’observation</b><p>Plant n° 12 • Hauteur : 14 cm</p><div class="bar"><b></b></div><span class="ok" id="ok">✔ Observation enregistrée</span><div class="hist" id="hist"></div><small>Historique de croissance</small></div></div>
+ <div class="scene end" id="s5"><h1>PLANT DIGITAL NURSERY</h1><h2>De la graine au repiquage</h2><p>Réalisé par le Délégué Abo</p><p>Projet Digital Farming School • 2026</p></div>
+ <div id="sig">Plant Digital Nursery by Délégué Abo</div>
+ <div id="sub"></div><div id="prog"></div>
+</div>
+<div id="ctl"><button id="btn">▶ Lancer la vidéo</button><button id="fs">Plein écran</button><span id="time">0:00 / 0:45</span></div>
+<script>
+var steps=[["🌰","Semences"],["🌱","Semis"],["💧","Germination"],["☀️","Entretien"],["🪴","Repiquage"],["📋","Suivi"]];
+var agri=[["📡","Capteurs"],["🚁","Drones"],["🏷️","Panneaux"]];
+function chips(id,a){document.getElementById(id).innerHTML=a.map(function(x){return '<div class="chip"><i>'+x[0]+'</i>'+x[1]+'</div>'}).join("")}
+chips("steps",steps);chips("agri",agri);
+var h=[3,5,6,8,10,13,15];document.getElementById("hist").innerHTML=h.map(function(){return "<b></b>"}).join("");
+var scenes=[[0,5,"Bienvenue sur Plant Digital Nursery, l’application de suivi d’une pépinière numérique de tomate."],
+[5,12,"Découvrez comment préparer votre espace de production : matériel, substrat et conditions idéales."],
+[12,22,"De la préparation des semences au repiquage, suivez les six étapes du développement des plants."],
+[22,31,"Capteurs, drones et panneaux d’identification : l’Agritech accompagne l’observation de chaque plant."],
+[31,40,"Chaque observation est enregistrée dans la fiche de suivi et reste consultable à tout moment."],
+[40,45,"Plant Digital Nursery : de la graine au repiquage."]];
+var $=function(i){return document.getElementById(i)},T=45,t0=null,cur=-1,raf;
+function fmt(s){return "0:"+(s<10?"0":"")+Math.floor(s)}
+function show(i){
+ document.querySelectorAll(".scene").forEach(function(e,k){e.classList.toggle("on",k===i)});
+ $("sub").textContent=scenes[i][2];$("sig").style.opacity=i===5?0:.7;
+ if(i===4){var b=$("hist").children;$("ph").classList.remove("go");$("ok").classList.remove("on");for(var k=0;k<b.length;k++)b[k].style.height="0";
+  setTimeout(function(){$("ph").classList.add("go")},400);setTimeout(function(){$("ok").classList.add("on")},3000);
+  setTimeout(function(){for(var k=0;k<b.length;k++)b[k].style.height=(h[k]*6)+"%"},4500)}
+}
+function tick(now){
+ var t=(now-t0)/1000;
+ if(t>=T){t=T;end();return}
+ var i=scenes.findIndex(function(s){return t>=s[0]&&t<s[1]});
+ if(i!==cur){cur=i;show(i)}
+ if(i===2){var k=Math.min(5,Math.floor((t-12)/1.66));document.querySelectorAll("#steps .chip").forEach(function(c,n){c.classList.toggle("on",n<=k)})}
+ if(i===3){var k2=Math.min(2,Math.floor((t-22)/3));document.querySelectorAll("#agri .chip").forEach(function(c,n){c.classList.toggle("on",n<=k2)})}
+ if(i<2||i>3){document.querySelectorAll(".chip").forEach(function(c){if(i===1)c.classList.add("on")})}
+ $("prog").style.width=(t/T*100)+"%";$("time").textContent=fmt(t)+" / 0:45";
+ raf=requestAnimationFrame(tick);
+}
+function end(){$("btn").textContent="↻ Rejouer";$("prog").style.width="100%";$("time").textContent="0:45 / 0:45"}
+function start(){cancelAnimationFrame(raf);cur=-1;document.querySelectorAll("#steps .chip,#agri .chip").forEach(function(c){c.classList.remove("on")});
+ $("btn").textContent="↻ Rejouer";t0=performance.now();raf=requestAnimationFrame(tick)}
+$("btn").onclick=start;
+$("fs").onclick=function(){var s=$("stage");if(s.requestFullscreen)s.requestFullscreen()};
+show(0);
+</script>
+</body>
+</html>
